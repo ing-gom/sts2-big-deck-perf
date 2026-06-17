@@ -1,0 +1,11 @@
+{
+  "id": "Sts2BigDeckPerf",
+  "name": "StS2 Big Deck Performance",
+  "author": "inggom",
+  "description": "수천~수만 장 규모의 거대한 덱(예: Pael's Growth 복제로 불어난 덱)에서 전투가 멈추거나 끊기는 문제를 최적화합니다. 바닐라는 카드의 더미 위치 조회(card.Pile)와 전투 진입 덱 구성, 카드 값 계산을 매번 전체 덱을 훑는 방식으로 처리해, 덱이 커지면 전투 진입·드로우·카드 사용마다 O(N)~O(N²) 비용이 발생해 프리즈가 생깁니다. 이 모드는 더미 조회를 캐시(O(1))하고, 전투 진입 덱 구성을 일괄 처리하며, Perfected Strike 같은 '덱의 카드 수에 비례'하는 카드 값을 캐시하고, 동일 상태의 중복 카드 렌더를 건너뜁니다. 일반 크기 덱(약 1,000장 미만)은 전혀 영향받지 않으며, 게임 결과·RNG·카드 효과는 변하지 않고 성능만 최적화합니다.",
+  "version": "v0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
